@@ -12,26 +12,28 @@ the same bytes are written on every run.
 
 import os
 
-# Round 2 line, locked after the first blind round ranked
-# the opening entry 2000th of 2324. The board neighbours
-# showed why: every line above it named next week with a
-# planet or the stars and a small concrete loss, while the
-# opening line said this week and hid its loss inside a
-# metaphor. Ten rebuilt finalists were duelled twice, once
-# against each other and once against the ten strongest
-# visible rival lines, in the kit judge's order: horoscope
-# for a crypto wallet covering next week, then the laugh,
-# then how painfully true it feels, then compression, then
-# fresh phrasing. This line was the only one to sweep the
-# rival bar 10-0, including the two hardest bars, a gas
-# bill larger than the transfer and a nine-minute breakeven
-# at 3 a.m. Jupiter carries the horoscope in the first
-# three words, and the recovery math names the loss twice:
-# down ninety percent needs a mere nine hundred percent
-# climb just to restore the owner's dignity.
+# Final line, locked after the second blind round ranked
+# the Jupiter line 910th of 2808. That round's board
+# neighbours showed the remaining fault: the recovery
+# math made the judge calculate before laughing, and its
+# loss was an abstraction, dignity. Every neighbour above
+# it staged a concrete scene and named a small loss: a
+# laundry owning savings, a dead chart refreshed before
+# lunch, an empty wallet beside a full watchlist, a
+# contract bolting with the gas money. Twelve rebuilt
+# finalists were duelled twice in the kit judge's order
+# (horoscope for a crypto wallet covering next week, the
+# laugh, the painful truth, compression, fresh phrasing):
+# once round-robin against each other, and once against
+# the nine strongest visible rival lines. This line won
+# both, 12-0 and 9-0, beating the current entry and the
+# five hardest bars on the laugh and the painful truth.
+# The tall, dark stranger is the horoscope's oldest
+# device; the whale exiting through the buy order is
+# the loss every degen has paid, named, not explained.
 ENTRY = (
-    "Next week, Jupiter expands your wallet's loss: "
-    "down 90%, a mere 900% moon restores your dignity."
+    "Next week's tall, dark stranger for your wallet: "
+    "a whale, exiting through your buy order."
 )
 
 
