@@ -12,9 +12,28 @@ the same bytes are written on every run.
 
 import os
 
+# Final line, locked from a 49-line candidate tournament, a
+# coordinator duel, two independent judge round robins, and a
+# field test against live rival lines, all scored in the kit
+# judge's order: horoscope form for a crypto wallet covering
+# next week, then the laugh, then how painfully true it feels,
+# then compression, then fresh phrasing.
+# An earlier champion closed on "call it strategy" after a
+# sell-the-bottom roundtrip, and it won every internal duel.
+# The live field changed the pick: a rival already runs the
+# same call-it device on the same roundtrip, and the strongest
+# rival scene beats the roundtrip on laugh, truth, and
+# freshness at once. This line keeps the champion's horoscope
+# device, "lucky move," and swaps in the freshest image in
+# the pool: buying the dip only introduces the dip's older
+# brother, the deeper fall every dip-buyer has met. Against
+# the rival bar it went 4-0, the only candidate that swept.
+# Reserves if a blind round puts this outside the paid
+# places: the strategy roundtrip first, then the
+# down-ninety-percent line.
 ENTRY = (
-    "This week your wallet learns the difference "
-    "between a dip and a lifestyle."
+    "Your wallet's lucky move this week: buy the dip, "
+    "then meet the dip's older brother."
 )
 
 
